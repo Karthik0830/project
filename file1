@@ -1,0 +1,19 @@
+
+#!/bin/bash
+
+echo "enter the username"
+read -r username
+
+if [[ "$username" == "admin" ]]; then
+    echo "enter the password"
+    read -r -s password
+    echo # adds a newline after hidden password input
+
+    if [[ "$password" == "testyantra123" ]]; then
+        echo "authentication successful"
+    else
+        echo "authentication not successful"
+    fi
+else
+    echo "invalid username"
+fi
