@@ -1,0 +1,11 @@
+#!/bin/bash
+
+echo "enter the range"
+read range
+sum=1
+
+for (( i=1;i<=range;i++)) do
+     sum=$(( sum*i ))
+done
+
+echo $sum
